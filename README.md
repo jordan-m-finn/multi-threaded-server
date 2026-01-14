@@ -116,7 +116,7 @@ make clean
 ## Project Structure
 
 ```
-zotdonate/
+multi-threaded-server/
 ├── include/
 │   ├── debug.h          # Debug/logging macros
 │   ├── linkedlist.h     # Thread-safe linked list
@@ -133,7 +133,6 @@ zotdonate/
 │   ├── RWhelpers.c      # RW helper implementations
 │   ├── PCserver.c       # Producer-consumer server main
 │   └── PChelpers.c      # PC helper implementations
-├── bin/                 # Compiled binaries
 ├── Makefile
 └── README.md
 ```
